@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: GestionScolarite2
+  datasource:
+    url: ${DATABASE_URL}
+    password: ${PASSWORD}
+    username: ${USER}
+  jpa:
+    #database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: create
+
+  profiles:
+    active: mysql , dev
+
+logging:
+  level:
+    root: info
+    sql: warn
+    web: warn
+    #url jdbc:postgresql://localhost:5432/first_webservice
+    #org.postgresql.Driver
+
+
+

@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/gestion_scolaire
+    username: root
+    password:
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+isep:
+  dbe:
+    nbApprenants: 34
+  taux:
+    fille: 0.65
+    etranger: 0.05
+
